@@ -1,0 +1,11 @@
+101,Single,1500.0,false
+102,Single,1500.0,true
+201,Double,2500.0,false
+202,Double,2500.0,true
+301,Deluxe,4500.0,true
+302,Deluxe,4500.0,true
+305,Deluxe,3200.0,true
+105,Deluxe,4500.0,true
+106,Single,1500.0,true
+108,Single,1500.0,true
+104,Double,4000.0,true

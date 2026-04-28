@@ -1,0 +1,12 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Launch Hotel Management",
+            "request": "launch",
+            "mainClass": "HotelManagementApp",
+            "vmArgs": "--module-path ./lib --add-modules javafx.controls,javafx.fxml"
+        }
+    ]
+}
